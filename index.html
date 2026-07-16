@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tashkent Travel — путешествия по Шёлковому пути</title>
+<meta name="description" content="Tashkent Travel — туры в Турцию, Египет, Грузию, Японию и другие страны по выгодным ценам.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700;800&family=Caveat:wght@600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg" id="mainNav">
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+<span class="mark"></span> Tashkent Travel
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Открыть меню">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+<li class="nav-item"><a class="nav-link" href="#tours">Туры</a></li>
+<li class="nav-item"><a class="nav-link" href="#reasons">Причины</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+<li class="nav-item"><a class="nav-link nav-cta" href="#order">Забронировать тур</a></li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+
+<section id="home" class="hero">
+<div class="container">
+
+<div class="row g-4">
+
+<div class="col-lg-6">
+<span class="hero-eyebrow">Шёлковый путь · с 2016 года</span>
+<h1>Добро пожаловать <br><em>в Ташкент</em></h1>
+<p class="lead">Здесь великолепно сплетены древняя история и современность, пустыня и оазисы, традиции и гостеприимство.</p>
+<a href="#tours" class="hero-cta">Смотреть туры →</a>
+</div>
+
+<div class="col-lg-6">
+<div class="hero-art">
+<svg viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Купола и минареты Регистана">
+<path d="M0 340 L0 260 Q40 220 80 260 L80 340 Z" fill="#C1502E"/>
+<path d="M60 340 L60 180 Q120 120 180 180 L180 340 Z" fill="#9C3E22"/>
+<rect x="110" y="90" width="20" height="100" fill="#9C3E22"/>
+<ellipse cx="120" cy="88" rx="16" ry="14" fill="#C1502E"/>
+<path d="M170 340 L170 200 Q240 130 310 200 L310 340 Z" fill="#C1502E"/>
+<rect x="230" y="70" width="20" height="140" fill="#C1502E"/>
+<ellipse cx="240" cy="66" rx="18" ry="16" fill="#9C3E22"/>
+<path d="M300 340 L300 230 Q350 190 400 230 L400 340 Z" fill="#9C3E22"/>
+<path d="M370 340 L370 250 Q410 215 450 250 L450 300 L480 300 L480 340 Z" fill="#C1502E"/>
+<circle cx="410" cy="60" r="34" fill="#EBE1C7" opacity="0.9"/>
+</svg>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<div class="wave-top">
+<svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 30 Q 120 0 240 30 T 480 30 T 720 30 T 960 30 T 1200 30 T 1440 30 V60 H0 Z" fill="#4C7C74"/>
+</svg>
+</div>
+
+<section id="reasons">
+<div class="container">
+
+<span class="section-eyebrow">Почему именно мы</span>
+<h2 class="section-title">Причины посетить стран</h2>
+<p class="section-sub">Пять вещей, ради которых стоит хотя бы раз приехать в город на Шёлковом пути.</p>
+
+<div class="reasons-track" id="reasonsTrack">
+
+<div class="reason-card">
+<img src="https://arttour.ru/images/news/2-6.jpg" alt="Регистан" loading="lazy">
+<div class="lbl">Уникальная архитектура</div>
+</div>
+
+<div class="reason-card">
+<img src="https://images.gastronom.ru/zTjzbIjD2fN07wPVH0gS4QmyiJSOkQCVe5pEhGxvSsk/pr:content-group-cover-image/g:ce/rs:auto:0:0:0/L2Ntcy9hbGwtaW1hZ2VzL2ZkZDYwM2QyLWUzZTItNGM5ZC04MzdkLTg3OTZmNjFhZWYxYS5qcGc.webp" alt="Плов и лепёшки" loading="lazy">
+<div class="lbl">Французская кухня</div>
+</div>
+
+<div class="reason-card">
+<img src="https://simple-tour.ru/images/JgZaa1YSDS%201.jpeg" alt="Голубые купола" loading="lazy">
+<div class="lbl">Богатая история</div>
+</div>
+
+<div class="reason-card">
+<img src="https://simple-tour.ru/images/blog/O789qEJkEC.png" alt="Восточный базар" loading="lazy">
+<div class="lbl">Тёплое гостеприимство</div>
+</div>
+
+<div class="reason-card">
+<img src="https://news.cgtn.com/news/2025-06-15/Rediscovering-the-Silk-Road-A-shared-heritage-a-shared-future-1EdJ5AKtKSY/img/60c4e53678734079923d068861ea2340/60c4e53678734079923d068861ea2340.jpeg" alt="Шёлковый путь" loading="lazy">
+<div class="lbl">Дух Шёлкового пути</div>
+</div>
+
+</div>
+
+<div class="reasons-nav">
+<button type="button" onclick="scrollReasons(-1)" aria-label="Назад">←</button>
+<button type="button" onclick="scrollReasons(1)" aria-label="Вперёд">→</button>
+</div>
+
+</div>
+</section>
+
+<div class="wave-bottom">
+<svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 30 Q 120 60 240 30 T 480 30 T 720 30 T 960 30 T 1200 30 T 1440 30 V0 H0 Z" fill="#4C7C74"/>
+</svg>
+</div>
+
+
+<section id="letter">
+<div class="container">
+
+<div class="letter-wrap">
+
+<div class="letter-photo">
+<img src="https://www.apta.uz/uploads/photo/7a924a95fe9efe607075334aaecbaa96.jpg" alt="Улочки Самарканда">
+</div>
+
+<div class="letter-text">
+<h2>Приветствую тебя, дорогой путешественник!</h2>
+<p>
+Наша команда с любовью создаёт авторские туры по Узбекистану. Каждый уголок этой удивительной страны хранит истории
+и гостеприимство, и я хочу поделиться с вами их настоящей душой.
+</p>
+<p>
+Наши туры — это не просто путешествия, это уникальные истории, которые мы создаём вместе с вами. Мы тщательно
+разрабатываем маршруты, выбирая самые впечатляющие места и знакомя вас с настоящими традициями и культурой.
+</p>
+<p>
+Присоединяйтесь к нам и откройте для себя Узбекистан, который вы ещё не знали.
+</p>
+<div class="letter-sign">Сергей Абрамов</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<section id="tours" class="section-pad">
+<div class="container">
+
+<span class="section-eyebrow">Направления</span>
+<h2 class="section-title">Популярные туры</h2>
+<p class="section-sub">Восемь маршрутов, которые выбирают чаще всего — от коротких поездок выходного дня до больших путешествий.</p>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b" class="card-img-top" alt="Побережье Турции" loading="lazy">
+<span class="price-tag">от $850</span>
+</div>
+<div class="card-body">
+<h5>Турция</h5>
+<p class="duration">7 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Турция" data-days="7 дней" data-price="от $850"
+data-img="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b"
+data-desc="Средиземноморское побережье, тёплое море и античные руины Эфеса. В программе — экскурсия по Стамбулу и день на яхте вдоль бирюзового берега.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3" class="card-img-top" alt="Пирамиды Египта" loading="lazy">
+<span class="price-tag">от $950</span>
+</div>
+<div class="card-body">
+<h5>Египет</h5>
+<p class="duration">7 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Египет" data-days="7 дней" data-price="от $950"
+data-img="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3"
+data-desc="Пирамиды Гизы, Нил и Красное море в одной поездке. Отель на берегу с all-inclusive и экскурсия в Каир с гидом.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963" class="card-img-top" alt="Горы Грузии" loading="lazy">
+<span class="price-tag">от $700</span>
+</div>
+<div class="card-body">
+<h5>Грузия</h5>
+<p class="duration">5 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Грузия" data-days="5 дней" data-price="от $700"
+data-img="https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+data-desc="Горы Кавказа, Тбилиси и Кахетия с дегустацией вина. Короткая поездка, которая ощущается как большое путешествие.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" class="card-img-top" alt="Храмы Японии" loading="lazy">
+<span class="price-tag">от $1800</span>
+</div>
+<div class="card-body">
+<h5>Япония</h5>
+<p class="duration">10 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Япония" data-days="10 дней" data-price="от $1800"
+data-img="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf"
+data-desc="Токио, Киото и старинные храмы среди гор. Поездка на скоростном поезде и вечер в квартале Гион.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" class="card-img-top" alt="Париж, Франция" loading="lazy">
+<span class="price-tag">от $1200</span>
+</div>
+<div class="card-body">
+<h5>Франция</h5>
+<p class="duration">6 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Франция" data-days="6 дней" data-price="от $1200"
+data-img="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+data-desc="Париж, Лувр и вечер у Эйфелевой башни. Отель в центре города и день в замках Луары по желанию.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="card-img-top" alt="Улочки Италии" loading="lazy">
+<span class="price-tag">от $1100</span>
+</div>
+<div class="card-body">
+<h5>Италия</h5>
+<p class="duration">6 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Италия" data-days="6 дней" data-price="от $1100"
+data-img="https://images.unsplash.com/photo-1505761671935-60b3a7427bad"
+data-desc="Рим, Флоренция и побережье Амальфи. Классический маршрут для первой поездки по Италии.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef" class="card-img-top" alt="Небоскрёбы ОАЭ" loading="lazy">
+<span class="price-tag">от $1300</span>
+</div>
+<div class="card-body">
+<h5>ОАЭ</h5>
+<p class="duration">5 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="ОАЭ" data-days="5 дней" data-price="от $1300"
+data-img="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef"
+data-desc="Дубай: небоскрёбы, пустынное сафари и пляжи Персидского залива. Хорошо подходит для короткой яркой поездки.">Подробнее</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="tour-card">
+<div class="img-wrap">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" class="card-img-top" alt="Пляжи Таиланда" loading="lazy">
+<span class="price-tag">от $1000</span>
+</div>
+<div class="card-body">
+<h5>Таиланд</h5>
+<p class="duration">7 дней</p>
+<button class="btn-outline-terracotta" type="button" onclick="openTourModal(this)"
+data-name="Таиланд" data-days="7 дней" data-price="от $1000"
+data-img="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+data-desc="Пляжи Пхукета, тропические острова и вечерние рынки Бангкока. Отдых с большим количеством свободного времени.">Подробнее</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="about" class="section-pad">
+<div class="container">
+
+<span class="section-eyebrow">С 2016 года</span>
+<h2 class="section-title">О компании</h2>
+<p class="section-sub">Нажмите, чтобы развернуть.</p>
+
+<div class="panel" id="panel-about">
+
+<button class="panel-header" type="button" onclick="togglePanel('panel-about')" aria-expanded="false">
+<span>О нас</span>
+<span class="panel-icon">+</span>
+</button>
+
+<div class="panel-body">
+<div class="panel-body-inner">
+<p>
+Tashkent Travel организует комфортный отдых с 2016 года.
+Мы подбираем туры в Турцию, Египет, Грузию, Японию и другие
+страны, беря на себя перелёты, отели и программу — вам остаётся
+только собрать чемодан.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<section id="contact" class="section-pad">
+<div class="container">
+
+<span class="section-eyebrow">На связи</span>
+<h2 class="section-title">Контакты</h2>
+<p class="section-sub">Нажмите, чтобы развернуть.</p>
+
+<div class="panel" id="panel-contact">
+
+<button class="panel-header" type="button" onclick="togglePanel('panel-contact')" aria-expanded="false">
+<span>Контакты</span>
+<span class="panel-icon">+</span>
+</button>
+
+<div class="panel-body">
+<div class="panel-body-inner">
+
+<div class="contact-list">
+
+<div class="contact-item">
+<span class="ic">☎</span>
+<span class="txt">+998 93 135 3542</span>
+</div>
+
+<div class="contact-item">
+<span class="ic">✉</span>
+<span class="txt">tashkenttravel@gmail.com</span>
+</div>
+
+<div class="contact-item">
+<span class="ic">⚑</span>
+<span class="txt">Ташкент, ул. Шота Руставели, 113</span>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<section id="order" class="section-pad">
+<div class="container">
+
+<span class="section-eyebrow">Заявка</span>
+<h2 class="section-title">Заказать тур</h2>
+<p class="section-sub">Оставьте контакты — подберём тур и перезвоним, чтобы согласовать детали.</p>
+
+<div class="order-card">
+
+<form id="orderForm" novalidate>
+
+<input type="text" id="fName" class="form-control mb-3" placeholder="Ваше имя" required minlength="2">
+
+<input type="tel" id="fPhone" class="form-control mb-3" placeholder="Телефон, например +998 90 123 4567" required pattern="^[0-9+\s\-()]{7,20}$">
+<div class="form-hint" id="phoneHint"></div>
+
+<select class="form-select mb-3" aria-label="Направление">
+<option>Турция</option>
+<option>Египет</option>
+<option>Грузия</option>
+<option>Япония</option>
+</select>
+
+<input type="date" id="fDate" class="form-control mb-3" aria-label="Дата поездки" required>
+
+<button type="submit" class="btn-terracotta">
+Отправить заявку
+</button>
+
+</form>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="foot-brand"> Tashkent Travel</div>
+<div>© 2026 Tashkent Travel. Все права защищены.</div>
+</footer>
+
+<div class="tour-modal" id="tourModal" role="dialog" aria-modal="true" aria-labelledby="tourModalTitle">
+<div class="tour-modal-backdrop" onclick="closeTourModal()"></div>
+
+<div class="tour-modal-dialog">
+
+<button class="tour-modal-close" type="button" onclick="closeTourModal()" aria-label="Закрыть">✕</button>
+
+<img id="tourModalImg" src="" alt="">
+
+<div class="tour-modal-body">
+<span class="price-tag" id="tourModalPrice"></span>
+<h3 id="tourModalTitle"></h3>
+<p class="duration" id="tourModalDays"></p>
+<p id="tourModalDesc"></p>
+
+<a href="#order" class="btn-terracotta" onclick="closeTourModal()">Заказать этот тур</a>
+</div>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
